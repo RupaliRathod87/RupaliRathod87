@@ -1,0 +1,5 @@
+venv
+generate_ppt.py
+known_faces
+static/uploads
+database/attendance.db
