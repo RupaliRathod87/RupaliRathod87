@@ -91,7 +91,6 @@ This system streamlines the traditional attendance marking process by using comp
 
 ## 👨‍💻 Developed By
 
-- **[Your Name]** (Final Year Project)
 - **Department of Computer Science**
 
 ---
