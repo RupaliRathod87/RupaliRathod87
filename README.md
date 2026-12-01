@@ -91,6 +91,7 @@ This system streamlines the traditional attendance marking process by using comp
 
 ## 👨‍💻 Developed By
 
+- **Rupali Rathod** (B.Sc. Computer Science Graduate)
 - **Department of Computer Science**
 
 ---
